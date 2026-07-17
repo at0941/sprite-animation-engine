@@ -1,0 +1,13 @@
+# Build outputs
+sae.o
+*_tmp.o
+demo
+tests/test_sae
+
+# Generated data files
+*.dat
+
+# Doxygen
+Doxyfile
+latex/
+SpriteAnimationEngineRefman.pdf
